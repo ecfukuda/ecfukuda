@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="262" viewBox="0 0 1000 262">
+<rect x="0.5" y="0.5" width="999" height="261" rx="12" fill="#0D1117" stroke="#30363D"/>
+<path d="M12 0.5h976a12 12 0 0 1 12 12V44H0.5V12.5a12 12 0 0 1 12-12z" fill="#161B22"/>
+<circle cx="26" cy="22" r="6.5" fill="#FF5F57"/><circle cx="48" cy="22" r="6.5" fill="#FEBC2E"/><circle cx="70" cy="22" r="6.5" fill="#28C840"/>
+<text x="500" y="27" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">eduardo@arch</text>
+<g font-family="'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="16">
+<text x="28" y="82" style="white-space:pre"><tspan fill="#3FB950">$ </tspan><tspan fill="#E6EDF3">whoami</tspan></text>
+<text x="28" y="110" style="white-space:pre" fill="#C9D1D9">eduardo fukuda — cybersecurity</text>
+<text x="28" y="148" style="white-space:pre"><tspan fill="#3FB950">$ </tspan><tspan fill="#E6EDF3">cat focus.txt</tspan></text>
+<text x="28" y="176" style="white-space:pre"><tspan fill="#79C0FF">[soc]     </tspan><tspan fill="#C9D1D9">alert triage · log analysis · vulnerability exposure checks</tspan></text>
+<text x="28" y="202" style="white-space:pre"><tspan fill="#79C0FF">[siem]    </tspan><tspan fill="#C9D1D9">elastic stack · detection rules · log ingestion</tspan></text>
+<text x="28" y="228" style="white-space:pre"><tspan fill="#79C0FF">[defense] </tspan><tspan fill="#C9D1D9">dns filtering · phishing detection · host firewall</tspan></text>
+</g>
+</svg>
